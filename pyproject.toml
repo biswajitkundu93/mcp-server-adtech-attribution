@@ -1,0 +1,7 @@
+[project]
+name = "mcp-server-adtech-attribution"
+version = "0.1.0"
+description = "MCP server for AdTech S2S conversion tracking and attribution diagnostics"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.0.0"]
